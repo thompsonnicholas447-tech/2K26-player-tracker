@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marcus Graves - 2K26 Stats Tracker</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            color: #ecf0f1;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            background: #0f3460;
+            border-radius: 10px;
+            padding: 40px;
+            max-width: 600px;
+            width: 100%;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            border-bottom: 3px solid #e94560;
+            padding-bottom: 20px;
+        }
+
+        .player-name {
+            font-size: 2.5em;
+            font-weight: bold;
+            color: #e94560;
+        }
+
+        .player-number {
+            font-size: 1.2em;
+            color: #b8b8b8;
+            margin: 5px 0;
+        }
+
+        .player-team {
+            font-size: 1.1em;
+            color: #4ecdc4;
+            margin: 5px 0;
+        }
+
+        .player-info {
+            display: flex;
+            justify-content: space-around;
+            margin-top: 15px;
+            font-size: 0.9em;
+        }
+
+        .info-item {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 10px 20px;
+            border-radius: 5px;
+        }
+
+        .info-label {
+            color: #b8b8b8;
+            font-size: 0.85em;
+        }
+
+        .info-value {
+            color: #ecf0f1;
+            font-weight: bold;
+            margin-top: 5px;
+        }
+
+        .stats-section {
+            margin-bottom: 30px;
+        }
+
+        .section-title {
+            font-size: 1.3em;
+            color: #4ecdc4;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #4ecdc4;
+            padding-bottom: 10px;
+        }
+
+        .stat-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 12px;
+            background: rgba(255, 255, 255, 0.05);
+            margin-bottom: 10px;
+            border-radius: 5px;
+            border-left: 4px solid #e94560;
+        }
+
+        .stat-label {
+            color: #b8b8b8;
+        }
+
+        .stat-value {
+            color: #4ecdc4;
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+
+        .badge {
+            display: inline-block;
+            background: #e94560;
+            color: white;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.8em;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            color: #b8b8b8;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="player-name">MARCUS GRAVES</div>
+            <div class="player-number">#99</div>
+            <div class="player-team">Minnesota Timberwolves</div>
+            <div class="player-info">
+                <div class="info-item">
+                    <div class="info-label">Height</div>
+                    <div class="info-value">6'8"</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">Weight</div>
+                    <div class="info-value">240 lbs</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">Type</div>
+                    <div class="info-value">Enforcer</div>
+                </div>
+            </div>
+            <div class="badge">DEFENSIVE SPECIALIST</div>
+        </div>
+
+        <div class="stats-section">
+            <div class="section-title">Defensive Stats</div>
+            <div class="stat-row">
+                <span class="stat-label">Steals</span>
+                <span class="stat-value">87</span>
+            </div>
+            <div class="stat-row">
+                <span class="stat-label">Blocks</span>
+                <span class="stat-value">142</span>
+            </div>
+            <div class="stat-row">
+                <span class="stat-label">Deflections</span>
+                <span class="stat-value">156</span>
+            </div>
+            <div class="stat-row">
+                <span class="stat-label">Defensive Rebounds</span>
+                <span class="stat-value">312</span>
+            </div>
+        </div>
+
+        <div class="stats-section">
+            <div class="section-title">Fouls & Discipline</div>
+            <div class="stat-row">
+                <span class="stat-label">Personal Fouls</span>
+                <span class="stat-value">187</span>
+            </div>
+            <div class="stat-row">
+                <span class="stat-label">Flagrant Fouls</span>
+                <span class="stat-value">23</span>
+            </div>
+            <div class="stat-row">
+                <span class="stat-label">Technical Fouls</span>
+                <span class="stat-value">12</span>
+            </div>
+            <div class="stat-row">
+                <span class="stat-label">Ejections</span>
+                <span class="stat-value">3</span>
+            </div>
+            <div class="stat-row">
+                <span class="stat-label">Suspensions</span>
+                <span class="stat-value">1</span>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>2K26 Player Tracker | Season Stats Updated</p>
+        </div>
+    </div>
+</body>
+</html>
